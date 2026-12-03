@@ -254,3 +254,16 @@
 
   /* منع الصور الكبيرة من توسيع أعمدة الشبكة */
   .grid > *, .works > *, .about > * { min-width: 0; }
+
+  /* روابط الفوتر */
+  .f-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 24px; font-size: .9rem; }
+  .f-links a { color: #d6d1c6; }
+  .f-links a:hover { color: var(--brand); }
+
+  /* صفحات السياسات */
+  .legal { max-width: 820px; margin: 0 auto; }
+  .legal h2 { font-size: 1.15rem; margin: 26px 0 8px; }
+  .legal h2:first-child { margin-top: 0; }
+  .legal ul, .legal ol { padding-inline-start: 22px; color: #3b414b; display: grid; gap: 6px; }
+  .legal a { color: #8a6d00; font-weight: 600; }
+  .legal .updated { margin-top: 28px; padding-top: 14px; border-top: 1px dashed var(--line); color: var(--muted); font-size: .86rem; }
