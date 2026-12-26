@@ -1,13 +1,19 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "icodex-team",
+  "main": "src/index.js",
   "compatibility_date": "2026-10-12",
   "observability": {
     "enabled": true
   },
   "assets": {
-    "directory": "./docs"
+    "directory": "./docs",
+    "binding": "ASSETS",
+    "run_worker_first": ["/downloads/*", "/api/*"]
   },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "icodex-team", "database_id": "19dc9ee4-0c49-44e0-b689-5ba17c055b38", "migrations_dir": "migrations" }
+  ],
   "routes": [
     { "pattern": "icodex.team", "custom_domain": true },
     { "pattern": "www.icodex.team", "custom_domain": true }

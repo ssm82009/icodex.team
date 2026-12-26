@@ -41,7 +41,7 @@
     <img class="app-icon" src="assets/barq/icon.svg" alt="" width="76" height="76">
     <h1>برق: <span>مدير الملفات</span></h1>
     <p>تصفّح ملفاتك وعاينها وحوّل صيغها من برنامج واحد سريع لويندوز، بواجهة عربية كاملة.</p>
-    <div class="app-cta"><a class="buy app-dl" href="downloads/Barq-1.0.0-setup.exe" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>تحميل برق مجاناً</a><small>مجاني، الإصدار 1.0.0، نحو 6 ميجابايت، ويندوز 10 و11</small></div>
+    <div class="app-cta"><a class="buy app-dl" href="downloads/Barq-1.0.0-setup.exe" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>تحميل برق مجاناً</a><small>مجاني، الإصدار 1.0.0، نحو 6 ميجابايت، ويندوز 10 و11</small><small id="dl-count" hidden>عدد التحميلات: <b dir="ltr"></b></small></div>
   </div>
 </section>
 
@@ -143,6 +143,14 @@
   }));
   document.getElementById('lb-close').onclick = () => lb.close();
   lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+  const dl = document.getElementById('dl-count');
+  const showCount = () => fetch('/api/barq/downloads').then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+    dl.querySelector('b').textContent = String(d.count).padStart(5, '0');
+    dl.hidden = false;
+  }).catch(() => {});
+  showCount();
+  document.querySelectorAll('.app-dl').forEach(a => a.addEventListener('click', () => setTimeout(showCount, 2000)));
 </script>
 
 <footer>
