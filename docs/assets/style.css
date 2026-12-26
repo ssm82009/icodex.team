@@ -267,3 +267,45 @@
   .legal ul, .legal ol { padding-inline-start: 22px; color: #3b414b; display: grid; gap: 6px; }
   .legal a { color: #8a6d00; font-weight: 600; }
   .legal .updated { margin-top: 28px; padding-top: 14px; border-top: 1px dashed var(--line); color: var(--muted); font-size: .86rem; }
+
+  /* صفحة برنامج برق */
+  .app-hero .app-icon { display: block; margin-bottom: 14px; }
+  .app-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-top: 26px; }
+  .app-cta small { color: #c9c4b8; font-size: .9rem; }
+  .app-dl { background: var(--brand); color: var(--brand-ink); padding: 14px 26px; font-size: 1.05rem; }
+  .app-dl:hover { background: #d4af0e; }
+  .app-shot { border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+  .app-row { display: grid; grid-template-columns: 1.7fr 1fr; gap: 36px; align-items: center; margin-bottom: 48px; }
+  .app-row:nth-of-type(even) .app-shot { order: 2; }
+  .app-row:nth-of-type(even) { grid-template-columns: 1fr 1.7fr; }
+  .app-row:first-child > div { padding-top: 80px; }
+  .app-row h2 { font-size: 1.5rem; line-height: 1.4; }
+  .app-row p { color: #3b414b; margin-top: 8px; }
+  .app-h { font-size: 1.5rem; margin: 56px 0 20px; }
+  .app-gal { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .app-gal figcaption { color: var(--muted); font-size: .92rem; margin-top: 8px; }
+  .app-more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .app-more .panel { padding: 20px; box-shadow: none; }
+  .app-more p { font-size: .93rem; margin-top: 4px; }
+  .app-table { overflow-x: auto; }
+  .app-table table { width: 100%; border-collapse: collapse; text-align: start; }
+  .app-table th, .app-table td { padding: 11px 8px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: top; font-size: .94rem; }
+  .app-table tr:last-child > * { border-bottom: 0; }
+  .app-table thead tr:last-child > * { border-bottom: 1px solid var(--line); color: var(--muted); }
+  .app-table th[scope="row"] { font-weight: 600; min-width: 110px; }
+  .app-two { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; margin-top: 24px; align-items: start; }
+  .app-keys { list-style: none; display: grid; gap: 12px; }
+  .app-keys li { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .app-keys kbd { direction: ltr; font: inherit; font-size: .86rem; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; }
+  .app-end { margin-top: 24px; }
+  .app-end p { max-width: 720px; margin-bottom: 18px; }
+  .app-end details { margin-top: 18px; color: var(--muted); font-size: .88rem; }
+  .app-end code { display: block; overflow-wrap: anywhere; margin-top: 6px; text-align: left; }
+  .app-row > *, .app-gal > *, .app-two > * { min-width: 0; }
+  @media (max-width: 960px) {
+    .app-row, .app-row:nth-of-type(even), .app-two { grid-template-columns: 1fr; gap: 18px; }
+    .app-row:nth-of-type(even) .app-shot { order: 0; }
+    .app-row:first-child > div { padding-top: 0; }
+    .app-more { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) { .app-gal, .app-more { grid-template-columns: 1fr; } }
