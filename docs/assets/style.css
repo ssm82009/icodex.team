@@ -299,8 +299,6 @@
   .app-keys kbd { direction: ltr; font: inherit; font-size: .86rem; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 2px 10px; }
   .app-end { margin-top: 24px; }
   .app-end p { max-width: 720px; margin-bottom: 18px; }
-  .app-end details { margin-top: 18px; color: var(--muted); font-size: .88rem; }
-  .app-end code { display: block; overflow-wrap: anywhere; margin-top: 6px; text-align: left; }
   .app-row > *, .app-gal > *, .app-two > * { min-width: 0; }
   @media (max-width: 960px) {
     .app-row, .app-row:nth-of-type(even), .app-two { grid-template-columns: 1fr; gap: 18px; }
